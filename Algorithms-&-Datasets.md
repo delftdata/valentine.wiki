@@ -20,12 +20,16 @@ Cases to benchmark:
 | **Unionable** | yes   |     yes     |
 
 
+Evaluation Metrics:
+ - [ ] Precision@10/100/1000
+ - [ ] Recall@10/100/1000
+ - [ ] NDCG (?)
 
 Datasets:
- - [ ] TPC-H (KP has split all views and tables that are described in the clustering paper). All are unionable cases. Need to split vertically. 
- - [ ] 
- - [ ] 
- - [ ] 
- - [ ] 
+ - [X] TPC-H (KP has split all views and tables that are described in the clustering paper). All are unionable cases. Need to split vertically.  - TOP PRIORITY
+ - [ ] TPC-DI (?)
+ - [ ] OpenData (Miller?)
+ - [ ] MusicBrainz (?)
+ - [ ] ING (?)
 
 WiP split tables unti multiple tables. 
