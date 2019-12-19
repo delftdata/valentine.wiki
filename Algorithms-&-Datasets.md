@@ -22,7 +22,6 @@ Cases to benchmark:
 
 Evaluation Metrics:
  - [ ] Precision@10/100/1000
- - [ ] Recall@10/100/1000
  - [ ] NDCG (?)
 
 Datasets:
