@@ -2,7 +2,7 @@
 
 This is a guide on how to add new algorithms to the framework.
 
-#### Where
+#### How
 * Create a new branch from the [experiments-framework branch](https://github.com/tud-delta/schema-matching-benchmark/tree/experiments-framework). 
 * Add your implementation inside the [algorithms](https://github.com/tud-delta/schema-matching-benchmark/tree/experiments-framework/algorithms) folder. 
 * The main class of your algorithm must extend the [BaseMatcher class](https://github.com/tud-delta/schema-matching-benchmark/blob/experiments-framework/algorithms/base_matcher.py). 
@@ -10,7 +10,7 @@ This is a guide on how to add new algorithms to the framework.
 * Import the class that you extended inside the [algorithms.py](https://github.com/tud-delta/schema-matching-benchmark/blob/experiments-framework/algorithms/algorithms.py) script so that it is visible to the framework.
 
 
-**Important:** Make sure that the column names contain the table name as well e.g. column1 = table_name + "__" + column_name. This is needed because two columns might have the same name in two different tables.
+**Important:** Make sure that the column names are formatted as a tuple in the following way: (table_name, column_name). This is needed because two columns might have the same name in two different tables.
 
 **Important:** We need a similarity metric because we sort the results in descending order. If you have a distance metric use the following formula to convert it to a similarity metric 1/(1+D).  
 
